@@ -28,4 +28,4 @@ Authenticated users must be able to update their:
 The same validation rules apply.
 
 ## Non-functional Requirements
-The system must be highly available and be able to take additional load without code changes. In case of disruptions, it is acceptable if users must login again before continuing interaction with services.
+The system must be highly available and be able to take additional load without code changes. In case of disruptions, it is acceptable if users need to login again before continuing to interact with the services.
